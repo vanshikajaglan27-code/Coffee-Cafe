@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Cafe — Handcrafted Brews & Warm Vibes</title>
+  <meta name="description" content="Coffee Cafe serves handcrafted specialty coffee, artisan pastries, and warm vibes. Browse our menu, learn our story, and order your favorite brew today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =========== NAVBAR =========== -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="navbar__logo">☕ Coffee Cafe</a>
+    <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar__links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#order" class="btn btn--nav">Order Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- =========== HERO =========== -->
+  <header class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__particles" id="heroParticles"></div>
+    <div class="hero__content">
+      <p class="hero__tagline">est. 2018</p>
+      <h1 class="hero__title">Life Begins After <span class="highlight">Coffee</span></h1>
+      <p class="hero__subtitle">Handcrafted specialty brews made with love, served in a space designed for connection.</p>
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn--primary">Explore Menu</a>
+        <a href="#order" class="btn btn--outline">Order Now</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- =========== FEATURES STRIP =========== -->
+  <section class="features">
+    <div class="container features__grid">
+      <div class="feature-card">
+        <span class="feature-card__icon">🌱</span>
+        <h3>100% Organic</h3>
+        <p>Ethically sourced beans from sustainable farms worldwide.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-card__icon">🎨</span>
+        <h3>Artisan Crafted</h3>
+        <p>Every cup is a masterpiece, brewed by skilled baristas.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-card__icon">🚀</span>
+        <h3>Fast Delivery</h3>
+        <p>Hot and fresh at your doorstep in under 30 minutes.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-card__icon">💛</span>
+        <h3>Made with Love</h3>
+        <p>Passion in every cup, from bean to your beautiful mug.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== MENU =========== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <p class="section-label">Our Specialties</p>
+      <h2 class="section-title">The Menu</h2>
+      <div class="menu__tabs">
+        <button class="menu__tab active" data-category="hot">Hot Drinks</button>
+        <button class="menu__tab" data-category="cold">Cold Drinks</button>
+        <button class="menu__tab" data-category="pastries">Pastries</button>
+      </div>
+      <div class="menu__grid" id="menuGrid">
+        <!-- JS-rendered -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== ABOUT =========== -->
+  <section class="about" id="about">
+    <div class="container about__grid">
+      <div class="about__image-wrap">
+        <div class="about__image">
+          <div class="about__img-placeholder">
+            <span>☕</span>
+          </div>
+        </div>
+        <div class="about__badge">
+          <span class="about__badge-num">8+</span>
+          <span class="about__badge-text">Years of Excellence</span>
+        </div>
+      </div>
+      <div class="about__text">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title section-title--left">Crafted with Passion Since 2018</h2>
+        <p>What started as a small corner shop with a single espresso machine has blossomed into a beloved community gathering space. At <strong>Coffee Cafe</strong>, we believe that great coffee is more than a beverage — it's an experience.</p>
+        <p>Our beans travel from the lush highlands of Ethiopia, Colombia, and Guatemala, roasted in small batches right here to ensure peak freshness and flavor in every cup.</p>
+        <div class="about__stats">
+          <div class="about__stat">
+            <span class="about__stat-num" data-target="15000">0</span>+
+            <span class="about__stat-label">Happy Customers</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num" data-target="32">0</span>
+            <span class="about__stat-label">Coffee Varieties</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-num" data-target="5">0</span>
+            <span class="about__stat-label">Expert Baristas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========== TESTIMONIALS =========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <p class="section-label">What People Say</p>
+      <h2 class="section-title">Customer Love</h2>
+      <div class="testimonials__slider" id="testimonialSlider">
+        <div class="testimonial-card active">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"The best cappuccino I've ever had. The atmosphere is so warm and inviting — it's become my second home!"</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">A</div>
+            <div>
+              <strong>Ananya Sharma</strong>
+              <span>Regular Customer</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"I bring all my clients here for meetings. The ambiance is perfect and the cold brew is absolutely divine."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">R</div>
+            <div>
+              <strong>Rahul Mehta</strong>
+              <span>Business Professional</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Their chocolate croissant paired with a hazelnut latte is a combo made in heaven. Can't start my day without it!"</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">P</div>
+            <div>
+              <strong>Priya Patel</strong>
+              <span>Food Blogger</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials__dots" id="testimonialDots"></div>
+    </div>
+  </section>
+
+  <!-- =========== CONTACT =========== -->
+  <section class="contact" id="contact">
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <p class="section-label">Get in Touch</p>
+        <h2 class="section-title section-title--left">Visit Us Today</h2>
+        <div class="contact__detail">
+          <span class="contact__icon">📍</span>
+          <div>
+            <strong>Address</strong>
+            <p>42, MG Road, Connaught Place,<br/>New Delhi, India – 110001</p>
+          </div>
+        </div>
+        <div class="contact__detail">
+          <span class="contact__icon">📞</span>
+          <div>
+            <strong>Phone</strong>
+            <p>+91 98765 43210</p>
+          </div>
+        </div>
+        <div class="contact__detail">
+          <span class="contact__icon">✉️</span>
+          <div>
+            <strong>Email</strong>
+            <p>hello@coffeecafe.in</p>
+          </div>
+        </div>
+        <div class="contact__detail">
+          <span class="contact__icon">🕒</span>
+          <div>
+            <strong>Hours</strong>
+            <p>Mon – Fri: 7 AM – 10 PM<br/>Sat – Sun: 8 AM – 11 PM</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact__form" id="contactForm">
+        <h3 class="contact__form-title">Send us a Message</h3>
+        <div class="form-group">
+          <input type="text" id="formName" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <input type="email" id="formEmail" placeholder="Your Email" required />
+        </div>
+        <div class="form-group">
+          <textarea id="formMessage" placeholder="Your Message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- =========== ORDER MODAL =========== -->
+  <div class="modal-overlay" id="orderModal">
+    <div class="modal">
+      <button class="modal__close" id="modalClose">&times;</button>
+      <h2 class="modal__title">☕ Place Your Order</h2>
+      <form class="modal__form" id="orderForm">
+        <div class="form-group">
+          <label for="orderName">Full Name</label>
+          <input type="text" id="orderName" placeholder="John Doe" required />
+        </div>
+        <div class="form-group">
+          <label for="orderPhone">Phone Number</label>
+          <input type="tel" id="orderPhone" placeholder="+91 98765 43210" required />
+        </div>
+        <div class="form-group">
+          <label for="orderItem">Select Drink</label>
+          <select id="orderItem" required>
+            <option value="">Choose your coffee...</option>
+            <option value="Espresso – ₹149">Espresso – ₹149</option>
+            <option value="Cappuccino – ₹199">Cappuccino – ₹199</option>
+            <option value="Caramel Latte – ₹249">Caramel Latte – ₹249</option>
+            <option value="Hazelnut Mocha – ₹279">Hazelnut Mocha – ₹279</option>
+            <option value="Iced Americano – ₹179">Iced Americano – ₹179</option>
+            <option value="Cold Brew – ₹219">Cold Brew – ₹219</option>
+            <option value="Mango Smoothie – ₹199">Mango Smoothie – ₹199</option>
+            <option value="Chocolate Croissant – ₹159">Chocolate Croissant – ₹159</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="orderQty">Quantity</label>
+          <input type="number" id="orderQty" value="1" min="1" max="10" required />
+        </div>
+        <div class="form-group">
+          <label for="orderNote">Special Notes</label>
+          <textarea id="orderNote" placeholder="Any special requests..." rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Confirm Order</button>
+      </form>
+      <div class="modal__success" id="orderSuccess" style="display:none;">
+        <span class="modal__success-icon">🎉</span>
+        <h3>Order Placed!</h3>
+        <p>Thank you! Your coffee is being prepared. We'll contact you shortly.</p>
+        <button class="btn btn--primary" id="orderAnother">Order Another</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========== FOOTER =========== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <h3>☕ Coffee Cafe</h3>
+        <p>Handcrafted with passion, served with a smile. Your daily dose of happiness in a cup.</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="Instagram">📸</a>
+          <a href="#" class="footer__social" aria-label="Facebook">📘</a>
+          <a href="#" class="footer__social" aria-label="Twitter">🐦</a>
+          <a href="#" class="footer__social" aria-label="YouTube">🎬</a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <a href="#hero">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer__col">
+        <h4>Hours</h4>
+        <p>Mon – Fri: 7 AM – 10 PM</p>
+        <p>Sat – Sun: 8 AM – 11 PM</p>
+        <p>Holidays: 9 AM – 9 PM</p>
+      </div>
+      <div class="footer__col">
+        <h4>Newsletter</h4>
+        <p>Subscribe for exclusive deals & new blends.</p>
+        <form class="footer__newsletter" id="newsletterForm">
+          <input type="email" placeholder="your@email.com" required />
+          <button type="submit">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Coffee Cafe. All rights reserved. Brewed with ❤️</p>
+    </div>
+  </footer>
+
+  <!-- =========== BACK TO TOP =========== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
